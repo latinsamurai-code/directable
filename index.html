@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -9,255 +9,298 @@
 <meta property="og:url" content="https://directable.live/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="DIRECTABLE — Your human crew for AI filmmaking">
-<meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="Don't just prompt. Direct. Live 3D blocking with a pro artist, so your AI video follows your direction.">
+<meta property="og:image" content="https://directable.live/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://directable.live/#org", "name": "DIRECTABLE", "url": "https://directable.live/", "logo": "https://directable.live/logo-full.png", "email": "hello@directable.live", "slogan": "You direct. We block. AI renders.", "founder": {"@type": "Person", "name": "Eiji Han Shimizu", "jobTitle": "Film director"}}, {"@type": "Service", "name": "Live 3D blocking for AI video", "serviceType": "3D blocking and previs for AI video generation", "provider": {"@id": "https://directable.live/#org"}, "areaServed": "Worldwide", "url": "https://directable.live/", "description": "Direct a professional 3D artist live over video call. Together you stage your shot in Blender — camera, blocking and performance — and take the AI-ready blocking into AI video generators such as Seedance, Kling or Veo.", "offers": [{"@type": "Offer", "name": "Free trial", "price": "0", "priceCurrency": "USD", "description": "30-minute live session, by application"}, {"@type": "Offer", "name": "Live Blocking", "price": "69", "priceCurrency": "USD", "description": "Launch price per session hour, preparation included"}]}]}</script>
-<meta property="og:image" content="https://directable.live/hero2.jpg">
-<link rel="icon" href="logo-icon.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Caveat:wght@600;700&display=swap">
 <style>
-body{margin:0;background:#FFFFFF}
-a{color:#0B0B0C}a:hover{color:#B23F00}
-summary{list-style:none;cursor:pointer}
-summary::-webkit-details-marker{display:none}
-details[open] .plus{transform:rotate(45deg)}
-.plus{transition:transform .2s}
-.lbl-s{display:none}
-@media (max-width:600px){.lbl-l{display:none}.lbl-s{display:inline}}
-.how-cards{display:none}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{cursor:pointer}
-.chip input{position:absolute;opacity:0;pointer-events:none}
-.chip span{display:inline-block;border:1px solid #3A3C41;border-radius:999px;padding:8px 14px;font-size:14px;color:#E4E5E7;line-height:1.3}
-.chip input:checked+span{background:#FA5804;border-color:#FA5804;color:#0B0B0C;font-weight:600}
-.chip input:focus-visible+span{outline:2px solid #FA5804;outline-offset:2px}
-.if-blocking,.if-other{display:none!important}
-.failbox summary{list-style:none}.failbox summary::-webkit-details-marker{display:none}.failbox[open] .plus-s{display:inline-block;transform:rotate(45deg)}.plus-s{display:inline-block;transition:transform .2s;font-size:18px;margin-left:6px;color:#E4E5E7}
-.intake:has(#t-blocking:checked) .if-blocking,.intake:has(#f-other:checked) .if-other{display:flex!important}
-html{scroll-padding-top:76px}
-.nav-m{display:none}.nav-m summary::-webkit-details-marker{display:none}
-@media (max-width: 900px){.nav-d{display:none!important}.nav-m{display:block}}
-.m-only{display:none}
-h1,h2{text-wrap:balance}
-p{text-wrap:pretty}
-@media (max-width: 760px){.how-img{display:none}.how-cards{display:flex}.hero-img{max-height:none!important;min-height:0!important}.m-only{display:inline}.cam-row{flex-wrap:nowrap!important;overflow-x:auto;scroll-snap-type:x mandatory;margin-left:-20px!important;margin-right:-20px!important;padding:0 20px 6px;scroll-padding-left:20px;scrollbar-width:none}.cam-row::-webkit-scrollbar{display:none}.cam-row>div{flex:0 0 82%!important;scroll-snap-align:start}}
-input,textarea,select{font:inherit}
+  :root { --ink: #0B0B0C; --paper: #ECE7DC; --grey: #8E8C87; --line: #D9D6CF; --o: #FA5804; --o-text: #B23F00; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  img { display: block; max-width: 100%; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 40px); }
+  .disp { font-family: "Inter Tight", Inter, sans-serif; font-weight: 800; letter-spacing: -0.03em; line-height: 1.0; margin: 0; text-wrap: balance; }
+  h1.disp { line-height: 1.04; }
+  h2.disp { font-size: clamp(32px, 4.6vw, 64px); }
+  .hot { color: var(--o); }
+  .mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; }
+  .eyebrow { color: #6B6964; font-weight: 700; margin: 0 0 16px; }
+  .hand { font-family: Caveat, cursive; font-weight: 700; line-height: 1; }
+  .dot { color: var(--o); }
+  .tlink { font-weight: 600; text-decoration: none; border-bottom: 2px solid var(--ink); padding-bottom: 2px; }
+  .tlink:hover { color: var(--o-text); border-color: var(--o); }
+  .btn { display: inline-block; background: var(--ink); color: #fff; text-decoration: none; font-weight: 600; padding: 15px 26px; border-radius: 999px; }
+  .btn.o { background: var(--o); color: var(--ink); }
+  .btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+  section { padding: clamp(64px, 10vh, 120px) 0; }
+  .rule { border-top: 1px solid var(--line); }
+  .lead { font-size: clamp(17px, 1.4vw, 19px); color: #3A3A3C; max-width: 34em; margin: 18px 0 0; }
+
+  header { position: sticky; top: 0; z-index: 10; background: rgba(236,231,220,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; gap: 28px; height: 64px; }
+  .logo { height: 24px; width: auto; display: block; }
+  @media (max-width: 900px) { .logo { height: 21px; } }
+  header nav { display: flex; gap: 26px; margin-left: auto; font-size: 15px; }
+  header nav a { text-decoration: none; color: #3A3A3C; }
+  header .btn { padding: 10px 18px; font-size: 14px; white-space: nowrap; flex-shrink: 0; }
+
+  /* hero */
+  .hero { padding: clamp(40px, 8vh, 96px) 0 clamp(56px, 10vh, 110px); }
+  .hero .wrap { display: grid; grid-template-columns: 1.15fr 1fr; gap: 44px; align-items: center; }
+  .hero h1 { font-size: clamp(40px, 4.9vw, 72px); }
+  .hero h1 .l1 { white-space: nowrap; }
+  @media (max-width: 900px) { .hero h1 { font-size: clamp(40px, 11vw, 64px); } .hero h1 .l1 { white-space: normal; } }
+  .hero .lede { font-size: clamp(18px, 1.6vw, 21px); max-width: 30em; margin: 28px 0 28px; color: #2B2B2D; }
+  .hero .meta { margin-top: 20px; color: var(--grey); }
+  .poster { position: relative; box-shadow: 14px 14px 0 var(--ink); background: var(--o); }
+  .poster img { width: 100%; height: auto; }
+  .poster .slate { position: absolute; top: 14px; right: 16px; color: var(--ink); text-align: right; line-height: 1.5; }
+  .poster .note { position: absolute; top: 7%; left: 7%; font-size: clamp(28px, 2.8vw, 38px); color: var(--ink); transform: rotate(-6deg); }
+
+  /* problem */
+  .problem { background: var(--ink); color: #fff; }
+  .problem .eyebrow { color: #8E8C87; }
+  .problem .disp { font-size: clamp(30px, 4vw, 58px); }
+  .problem .after { margin-top: 32px; color: #C4C4C8; font-size: 13px; }
+
+  /* how: sketch to screen */
+  .problem .intent { margin: 48px 0 28px; border-left: 3px solid #FA5804; padding: 4px 0 4px 20px; max-width: 46em; }
+  .problem .intent .mono { color: #8E8C87; font-size: 11px; margin: 0 0 6px; letter-spacing: .08em; text-transform: uppercase; }
+  .problem .intent .q { font-size: clamp(18px, 1.6vw, 22px); margin: 0; color: #fff; }
+  .problem .vs { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .problem .vs figure { margin: 0; }
+  .problem .vs .lbl { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #8E8C87; margin: 0 0 10px; }
+  .problem .vs .lbl.hotl { color: #fff; }
+  .problem .vs .im { aspect-ratio: 16 / 9; overflow: hidden; }
+  .problem .vs .im img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .problem .vs figcaption { color: #C4C4C8; margin-top: 12px; font-size: 15px; }
+  .problem .vs figcaption span { color: #fff; font-weight: 600; }
+  .prep { display: flex; gap: 16px; align-items: baseline; margin-top: 40px; padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .prep b { font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; }
+  .soon { display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: center; margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--line); }
+  .soon img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; filter: grayscale(.3); }
+  .soon h3 { font-family: "Inter Tight", Inter, sans-serif; font-weight: 800; font-size: 22px; letter-spacing: -0.02em; margin: 6px 0 6px; }
+  .soon p { margin: 0; color: #45454A; }
+  @media (max-width: 900px) { .problem .vs, .soon { grid-template-columns: 1fr; } .prep { flex-direction: column; gap: 4px; } }
+  .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 48px; align-items: start; }
+  .flow figure { margin: 0; }
+  .flow .pic { aspect-ratio: 16 / 10; overflow: hidden; border-radius: 4px; background: #fff; display: flex; align-items: center; justify-content: center; }
+  .flow .pic.sketch { background: #fff; padding: 10px; }
+  .flow .pic svg { width: 100%; height: 100%; }
+  .flow .pic img { width: 100%; height: 100%; object-fit: cover; }
+  .flow figcaption { margin-top: 12px; font-size: 15px; color: #45454A; }
+  .flow figcaption b { display: block; font-family: "JetBrains Mono", monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); margin-bottom: 4px; }
+  .flow .arrowrow { display: none; }
+  .note-s { margin-top: 18px; color: var(--grey); font-size: 13px; }
+
+  /* backlot */
+  .backlot .head { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; align-items: end; }
+  .cams { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 44px; }
+  .cams figure { margin: 0; }
+  .cams img { width: 100%; border-radius: 4px; }
+  .cams figcaption { margin-top: 10px; display: flex; justify-content: space-between; color: var(--grey); }
+  .cams figcaption b { color: var(--ink); }
+
+  /* crew */
+  .crew .wrap { display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: center; }
+  .photo-slot { aspect-ratio: 4 / 3; border: 2px dashed #BDB9B0; border-radius: 6px; display: flex; align-items: center; justify-content: center; text-align: center; color: var(--grey); padding: 24px; }
+  .crew .stat { font-family: "Inter Tight", Inter, sans-serif; font-weight: 800; font-size: clamp(56px, 6.4vw, 88px); line-height: 1; margin: 28px 0 6px; letter-spacing: -0.04em; }
+  .crewpic { box-shadow: 14px 14px 0 var(--ink); }
+  .crewpic img { display: block; width: 100%; }
+  .crew p.stat { color: var(--ink); }
+  .crew p { color: #45454A; margin: 0 0 14px; max-width: 32em; }
+
+  /* pricing */
+  .plans { display: grid; grid-template-columns: 1fr 1fr; margin-top: 44px; border-top: 1.5px solid var(--ink); }
+  .plan { padding: 26px 32px 8px 0; }
+  .plan + .plan { padding-left: 32px; border-left: 1px solid var(--line); }
+  .plan .price { font-family: "Inter Tight", Inter, sans-serif; font-weight: 800; font-size: clamp(48px, 5vw, 68px); line-height: 1; letter-spacing: -0.04em; margin: 12px 0 4px; }
+  .plan .price small { font-size: 17px; font-weight: 600; letter-spacing: 0; color: var(--grey); }
+  .plan ul { list-style: none; padding: 0; margin: 16px 0 24px; }
+  .plan li { padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 16px; }
+  .tag { display: inline-block; margin-left: 10px; color: var(--o-text); border: 1px solid var(--o); border-radius: 999px; padding: 2px 9px; font-size: 11px; vertical-align: 2px; }
+  .fine { margin-top: 32px; color: var(--grey); font-size: 14px; max-width: 62em; }
+  .fine b { color: var(--ink); font-weight: 600; }
+
+  /* cta */
+  .cta { background: var(--ink); color: #fff; }
+  .cta .wrap { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; align-items: center; }
+  .cta .disp { font-size: clamp(30px, 4vw, 58px); }
+  .cta p { color: #A6A6AA; margin: 22px 0 30px; }
+  .cta p.disp, .problem p.disp { color: #fff; margin: 0; }
+  .cta .poster { box-shadow: 14px 14px 0 #2A2A2C; }
+
+  footer { padding: 56px 0 64px; font-size: 14px; color: #8E8C87; background: #0B0B0C; border-top: 1px solid #26262A; }
+  footer .dmark { height: 52px; width: auto; display: block; }
+  footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; }
+  footer nav { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-left: auto; }
+  footer a { text-decoration: none; color: #E8E6E1; } footer a:hover { color: #FA5804; }
+  .draft { position: fixed; bottom: 14px; left: 14px; z-index: 20; background: var(--ink); color: #fff; padding: 6px 12px; border-radius: 999px; }
+
+  @media (max-width: 900px) {
+    section { padding: 52px 0; }
+    .hero { padding: 32px 0 56px; }
+    header nav { display: none; }
+    header .btn { margin-left: auto; }
+    .hero .wrap, .crew .wrap, .cta .wrap, .backlot .head { grid-template-columns: 1fr; gap: 28px; }
+    .poster { max-width: 420px; margin-right: 14px; }
+    .flow { grid-template-columns: 1fr 1fr; gap: 22px 14px; }
+    .cams { grid-template-columns: 1fr 1fr; gap: 12px; }
+    .cams figcaption span { display: none; }
+    .plans { grid-template-columns: 1fr; }
+    .plan + .plan { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); margin-top: 16px; }
+  }
+  .mnav { display: none; }
+  @media (max-width: 900px) {
+    header .mnav { display: block; margin-left: 10px; border: 0 !important; }
+    header .mnav summary { display: grid !important; padding: 0 !important; justify-content: center !important; }
+    .mnav summary { list-style: none; cursor: pointer; width: 44px; height: 44px; display: grid; place-items: center; border: 1.5px solid var(--ink); border-radius: 999px; font-size: 22px; line-height: 1; flex-shrink: 0; }
+    .mnav summary::-webkit-details-marker { display: none; } .mnav summary::after { content: none !important; }
+    .mnav[open] summary { background: var(--ink); color: #fff; }
+    .mnav .panel { position: absolute; left: 0; right: 0; top: 100%; background: #ECE7DC; border-bottom: 1px solid var(--line); padding: 8px 20px 18px; display: flex; flex-direction: column; }
+    .mnav .panel a { text-decoration: none; color: var(--ink); font-size: 18px; font-weight: 600; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  }
+  /* Inter Tight headings */ .disp, h1, h2, h3 { letter-spacing: -0.035em; }
 </style>
-<style>html{scroll-behavior:smooth} img{max-width:100%}</style>
 </head>
 <body>
-<div style="background: #FFFFFF; color: #0B0B0C; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.55">
-<header style="position: sticky; top: 0; z-index: 50; border-bottom: 1px solid #ECECEC; background: rgba(255,255,255,0.94); backdrop-filter: saturate(180%) blur(10px); -webkit-backdrop-filter: saturate(180%) blur(10px)">
-<div style="max-width: 1200px; margin: 0 auto; padding: 12px clamp(20px, 5vw, 28px); display: flex; align-items: center; justify-content: space-between; gap: 16px">
-<a href="#top" aria-label="DIRECTABLE home" style="display: block; line-height: 0; flex: none"><img src="logo-mark.png" alt="DIRECTABLE." style="height: clamp(24px, 6vw, 32px); width: auto"></a>
-<nav class="nav-d" aria-label="Main" style="display: flex; gap: clamp(16px, 2vw, 28px); align-items: center; font-size: 15px; font-weight: 500"><a href="#how" style="color: #2B2D31; text-decoration: none">How it works</a><a href="#pricing" style="color: #2B2D31; text-decoration: none">Pricing</a><a href="blocking/" style="color: #2B2D31; text-decoration: none">AI Blocking</a><a href="dictionary/" style="color: #2B2D31; text-decoration: none">Dictionary</a><a href="faq/" style="color: #2B2D31; text-decoration: none">FAQ</a><a href="about/" style="color: #2B2D31; text-decoration: none">About</a></nav>
-<div style="display: flex; gap: 8px; align-items: center; flex: none">
-<a href="apply/" style="text-decoration: none; background: #0B0B0C; color: #FFFFFF; font-weight: 600; font-size: 15px; padding: 10px clamp(14px, 2.4vw, 20px); border-radius: 10px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; white-space: nowrap"><span class="lbl-l">Apply for a free trial</span><span class="lbl-s">Free trial</span></a>
-<details class="nav-m"><summary aria-label="Menu" style="list-style: none; cursor: pointer; width: 44px; height: 44px; border-radius: 10px; border: 1px solid #E2E2E4; display: flex; align-items: center; justify-content: center; font-size: 22px">≡</summary>
-<div style="position: absolute; right: clamp(20px, 5vw, 28px); top: 64px; width: min(280px, calc(100vw - 40px)); background: #FFFFFF; border: 1px solid #E2E2E4; border-radius: 14px; box-shadow: 0 20px 40px -20px rgba(11,11,12,0.35); padding: 6px 16px 10px; font-size: 16px; font-weight: 500"><a href="#how" onclick="this.closest('details').open=false" style="display: block; padding: 12px 4px; color: #0B0B0C; text-decoration: none; border-bottom: 1px solid #ECECEC">How it works</a><a href="#pricing" onclick="this.closest('details').open=false" style="display: block; padding: 12px 4px; color: #0B0B0C; text-decoration: none; border-bottom: 1px solid #ECECEC">Pricing</a><a href="blocking/" onclick="this.closest('details').open=false" style="display: block; padding: 12px 4px; color: #0B0B0C; text-decoration: none; border-bottom: 1px solid #ECECEC">AI Blocking</a><a href="dictionary/" onclick="this.closest('details').open=false" style="display: block; padding: 12px 4px; color: #0B0B0C; text-decoration: none; border-bottom: 1px solid #ECECEC">Dictionary</a><a href="faq/" onclick="this.closest('details').open=false" style="display: block; padding: 12px 4px; color: #0B0B0C; text-decoration: none; border-bottom: 1px solid #ECECEC">FAQ</a><a href="about/" onclick="this.closest('details').open=false" style="display: block; padding: 12px 4px; color: #0B0B0C; text-decoration: none; border-bottom: 1px solid #ECECEC">About</a></div>
-</details>
-</div>
-</div>
+
+<header>
+  <div class="wrap">
+    <a href="#top" aria-label="DIRECTABLE home"><img class="logo" src="/directable-wordmark-ink.svg" alt="DIRECTABLE."></a>
+    <nav aria-label="Main"><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="/blocking/">AI Blocking</a><a href="/dictionary/">Dictionary</a><a href="/faq/">FAQ</a><a href="/about/">About</a></nav>
+    <a class="btn" href="/apply/">Free trial</a>
+    <details class="mnav"><summary aria-label="Menu"><svg width="18" height="14" viewBox="0 0 18 14" aria-hidden="true"><path d="M0 1h18M0 7h18M0 13h18" stroke="currentColor" stroke-width="2"/></svg></summary><div class="panel"><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="/blocking/">AI Blocking</a><a href="/dictionary/">Dictionary</a><a href="/faq/">FAQ</a><a href="/about/">About</a></div></details>
+  </div>
 </header>
 
-<section id="top" style="max-width: 1200px; margin: 0 auto; padding: clamp(20px, 4vh, 48px) clamp(20px, 5vw, 28px) clamp(24px, 4vh, 48px); display: flex; flex-wrap: wrap; align-items: center; gap: clamp(28px, 3.5vw, 48px)">
-<div style="flex: 1 1 400px; min-width: 0">
-<p style="margin: 0 0 14px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(13px, 1.6vh, 15px); letter-spacing: 0.1em; color: #B23F00">YOUR HUMAN CREW FOR AI FILMMAKING</p>
-<h1 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(34px, min(3.9vw, 7.6vh), 66px); line-height: 1.04; letter-spacing: -0.02em"><span style="white-space: nowrap">Don't just prompt.</span><br>Direct<span style="color: #FA5804">.</span></h1>
-<p style="margin: clamp(14px, 2.4vh, 22px) 0 0; font-size: clamp(18px, 2.6vh, 22px); font-weight: 600; line-height: 1.35; color: #0B0B0C; max-width: 470px">AI makes beautiful videos. But not always the ones you want.</p>
-<p style="margin: 10px 0 0; font-size: clamp(16px, 2.2vh, 18px); color: #45474D; max-width: 470px">Direct a professional 3D artist live. Together you stage your scene in simple 3D — camera, movement, performance — so your AI video tool can follow your direction.</p>
-<p style="margin: 16px 0 0; font-size: 14px; color: #5E6067">No 3D skills needed · No subscription</p>
-</div>
-<div style="flex: 1.15 1 460px; min-width: 0">
-<img class="hero-img" src="hero3.jpg" alt="Concept image: a director raises his hand and says Raise his right hand, like this; his DIRECTABLE artist across the world answers Here, or a little higher, while a colour-coded stand-in raises its right hand in Blender. Your direction. In real time." style="display: block; width: 100%; height: auto; aspect-ratio: 1672 / 941; object-fit: cover; max-height: calc(100vh - 220px); min-height: 240px; border-radius: 16px; box-shadow: 0 30px 60px -30px rgba(11,11,12,0.45)">
-<p style="margin: 8px 2px 0; font-size: 12px; color: #6B6E75; text-align: right">Concept visual of a live session</p>
-</div>
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="mono eyebrow">Your human crew for AI filmmaking</p>
+      <h1 class="disp"><span class="l1">Don’t just prompt.</span><br><span class="hot">Direct.</span></h1>
+      <p class="lede">Direct a professional 3D artist, live. Together you block your shot in simple 3D — and give your AI video tool clearer direction.</p>
+      <a class="tlink" href="/apply/">Apply for a free 30-minute session →</a>
+      <p class="mono meta">No 3D skills needed · No subscription</p>
+    </div>
+    <div class="poster"><img src="/hero-session.jpg" alt="Illustration: a filmmaker on a video call directs a 3D artist, who moves two simple blocking figures on a rock in Blender; a sketchbook storyboard lies on the desk"></div>
+  </div>
 </section>
 
-<section id="problem" style="background: #FFFFFF; color: #0B0B0C">
-<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 10vh, 112px) clamp(20px, 5vw, 28px)">
-<p style="margin: 0 0 12px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 13px; letter-spacing: 0.14em; color: #B23F00">01 — THE PROBLEM</p>
-<h2 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(32px, 4.2vw, 56px); line-height: 1.04; letter-spacing: -0.02em; color: #0B0B0C">Beautiful shots. Wrong takes.</h2>
-<div style="margin-top: 26px; border-left: 3px solid #FA5804; padding: 6px 0 6px 18px; max-width: 820px">
-<p style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 13px; letter-spacing: 0.12em; color: #FA5804">THE DIRECTOR'S INTENTION</p>
-<p style="margin: 6px 0 0; font-size: clamp(18px, 1.9vw, 23px); font-style: italic; line-height: 1.4">“Eye level, over the senator’s shoulder. He raises his right hand and looks straight at him.”</p>
-</div>
-<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 28px">
-<div style="flex: 1 1 400px; min-width: 0">
-<p style="margin: 0 0 10px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 14px; letter-spacing: 0.12em; color: #D92D20">PROMPT ONLY</p>
-<p style="margin: 0 0 14px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(19px, 1.9vw, 25px); line-height: 1.25">Wrong hand. Wrong angle. Wrong eyeline. <span style="color: #D92D20">Generate. Repeat.</span></p>
-<div style="border-radius: 14px; overflow: hidden; aspect-ratio: 16 / 9; box-shadow: 0 24px 50px -28px rgba(11,11,12,0.5)"><img src="before.jpg" alt="Demonstration of a prompt-only result: a Roman general shot from a high, wide angle, looking away, the moment lost in the room" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px"><span style="display: inline-block; border: 1px solid #D92D20; color: #D92D20; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 600">High, wide angle</span><span style="display: inline-block; border: 1px solid #D92D20; color: #D92D20; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 600">Eyeline lost</span><span style="display: inline-block; border: 1px solid #D92D20; color: #D92D20; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 600">No clear focus</span></div>
-</div>
-<div style="flex: 1 1 400px; min-width: 0">
-<p style="margin: 0 0 10px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 14px; letter-spacing: 0.12em; color: #12805C">WITH DIRECTABLE</p>
-<p style="margin: 0 0 14px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(19px, 1.9vw, 25px); line-height: 1.25">Right hand. Eye level, over the shoulder. Looking at him. <span style="color: #12805C">Your shot.</span></p>
-<div style="border-radius: 14px; overflow: hidden; aspect-ratio: 16 / 9; box-shadow: 0 24px 50px -28px rgba(11,11,12,0.5)"><img src="after2.jpg" alt="Demonstration of a directed result: eye-level over-the-shoulder shot of the Roman general raising his right hand toward a senator" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px"><span style="display: inline-block; border: 1px solid #12805C; color: #12805C; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 600">Eye-level over-the-shoulder</span><span style="display: inline-block; border: 1px solid #12805C; color: #12805C; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 600">Right hand, on the beat</span><span style="display: inline-block; border: 1px solid #12805C; color: #12805C; border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 600">Eyes on the senator</span></div>
-</div>
-</div>
-<p style="margin: 18px 0 0; font-size: 14px; color: #5E6067">Demonstration images showing the kind of difference we aim for — not measured results. Real before-and-after videos from sessions coming soon.</p>
-</div>
+<section class="problem">
+  <div class="wrap">
+    <p class="mono eyebrow">01 — The problem</p>
+    <p class="disp">AI is brilliant<br>at taking suggestions.<br><span class="hot">Not directions.</span></p>
+    <div class="intent"><p class="mono">The director’s intention</p><p class="q">“Eye level, over the senator’s shoulder. He raises his right hand and looks straight at him.”</p></div>
+    <div class="vs">
+      <figure><p class="mono lbl">Prompt only</p><div class="im"><img src="/before.jpg" alt="Demonstration of a prompt-only result: a Roman general shot from a high, wide angle, looking away"></div><figcaption>Wrong hand. Wrong angle. Wrong eyeline. <span>Generate. Repeat.</span></figcaption></figure>
+      <figure><p class="mono lbl hotl">With DIRECTABLE</p><div class="im"><img src="/after2.jpg" alt="Demonstration of a directed result: eye-level over-the-shoulder shot of the Roman general raising his right hand toward a senator"></div><figcaption>Right hand. Eye level, over the shoulder. Looking at him. <span>Your shot.</span></figcaption></figure>
+    </div>
+    <p class="mono after">Demonstration images showing the kind of difference we aim for, not measured results. Real before-and-after videos from sessions coming soon.</p>
+  </div>
 </section>
 
-<section id="how" style="background: #0A0A0A; color: #FFFFFF">
-<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 10vh, 112px) clamp(20px, 5vw, 28px)">
-<p style="margin: 0 0 12px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 13px; letter-spacing: 0.14em; color: #FA5804">02 — HOW IT WORKS</p>
-<div style="margin: 14px 0 22px; border: 1px solid #2E3035; border-radius: 14px; padding: 18px 22px; display: flex; flex-wrap: wrap; gap: 6px 22px; align-items: baseline">
-<p style="margin: 0; flex: 0 0 auto; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 22px; color: #FFFFFF"><span style="color: #FA5804">00</span>&nbsp; WE PREPARE</p>
-<p style="margin: 0; flex: 1 1 320px; font-size: 15px; color: #C8C9CC">Before your session, your artist reads your brief, studies your references and builds your set, characters and props. You start directing the moment you arrive.</p>
-</div>
-<div class="how-img" style="margin: 12px 0 0">
-<img src="how-strip3.jpg" alt="How it works: 01 You direct, a director on a live call. 02 We block, a colour-coded Blender stand-in raising his right hand. 03 You generate, the blocking and references go into an AI tool. 04 Your final shot, a Roman general raising his hand before a crowd." style="display: block; width: 100%; height: auto; aspect-ratio: 2172 / 523">
-<div style="display: flex; gap: 8px; padding: 10px 0 0"><div style="flex: 1 1 0; min-width: 0; padding: 0 8px"><p style="margin: 0; font-size: 15px; color: #C8C9CC">Live on Zoom. Talk it through like on set.</p></div><div style="flex: 1 1 0; min-width: 0; padding: 0 8px"><p style="margin: 0; font-size: 15px; color: #C8C9CC">Your artist stages it in 3D: who stands where, who looks where, where the camera goes.</p></div><div style="flex: 1 1 0; min-width: 0; padding: 0 8px"><p style="margin: 0; font-size: 15px; color: #C8C9CC">Your blocking and references go into your AI video tool.</p></div><div style="flex: 1 1 0; min-width: 0; padding: 0 8px"><p style="margin: 0; font-size: 15px; color: #C8C9CC">Closer to what you directed, in fewer tries.</p></div></div>
-</div>
-<div class="how-cards" style="margin-top: 16px; flex-wrap: wrap; gap: 22px 16px"><div style="flex: 1 1 calc(50% - 8px); min-width: 0">
-<div style="aspect-ratio: 496 / 381; border-radius: 12px; overflow: hidden"><img src="how-1c.jpg" alt="A director giving notes on a live video call" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<p style="margin: 10px 0 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 16px; line-height: 1.2; color: #FFFFFF"><span style="color: #FA5804">01</span>&nbsp; YOU DIRECT</p>
-<p style="margin: 4px 0 0; font-size: 14px; line-height: 1.45; color: #C8C9CC">Live on Zoom. Talk it through like on set.</p>
-</div><div style="flex: 1 1 calc(50% - 8px); min-width: 0">
-<div style="aspect-ratio: 496 / 381; border-radius: 12px; overflow: hidden"><img src="how-2c.jpg" alt="Blender blocking: a stand-in raising his right hand, colour-coded right hand, left hand and face direction, inside a camera frame" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<p style="margin: 10px 0 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 16px; line-height: 1.2; color: #FFFFFF"><span style="color: #FA5804">02</span>&nbsp; WE BLOCK</p>
-<p style="margin: 4px 0 0; font-size: 14px; line-height: 1.45; color: #C8C9CC">Your artist stages it in 3D: who stands where, who looks where, where the camera goes.</p>
-</div><div style="flex: 1 1 calc(50% - 8px); min-width: 0">
-<div style="aspect-ratio: 496 / 381; border-radius: 12px; overflow: hidden"><img src="how-3c.jpg" alt="The blocking with location and character references feeding into an AI video generator" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<p style="margin: 10px 0 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 16px; line-height: 1.2; color: #FFFFFF"><span style="color: #FA5804">03</span>&nbsp; YOU GENERATE</p>
-<p style="margin: 4px 0 0; font-size: 14px; line-height: 1.45; color: #C8C9CC">Your blocking and references go into your AI video tool.</p>
-</div><div style="flex: 1 1 calc(50% - 8px); min-width: 0">
-<div style="aspect-ratio: 496 / 381; border-radius: 12px; overflow: hidden"><img src="how-4c.jpg" alt="Final shot: a Roman general raising his right hand before a crowd, following the blocking" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<p style="margin: 10px 0 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 16px; line-height: 1.2; color: #FFFFFF"><span style="color: #FA5804">04</span>&nbsp; YOUR FINAL SHOT</p>
-<p style="margin: 4px 0 0; font-size: 14px; line-height: 1.45; color: #C8C9CC">Closer to what you directed, in fewer tries.</p>
-</div></div>
-<p style="margin: 20px 0 0; font-size: 14px; color: #9A9CA1">Concept images, not actual generation results.</p>
-<div style="margin-top: 36px; padding-top: 28px; border-top: 1px solid #2E3035; display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; justify-content: space-between">
-<p style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(20px, 2.2vw, 26px); color: #FFFFFF">Got a shot AI keeps getting wrong<span style="color: #FA5804">?</span></p>
-<a href="apply/" style="text-decoration: none; background: #FA5804; color: #0B0B0C; font-weight: 700; padding: 15px 26px; border-radius: 10px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">Try it free — 30 minutes</a>
-</div>
-</div>
+<section class="how" id="how">
+  <div class="wrap">
+    <p class="mono eyebrow">02 — How it works</p>
+    <h2 class="disp">Less prompting.<br><span>More directing.</span></h2>
+    <p class="lead">One scene, start to finish: from a rough sketch to an AI-generated shot.</p>
+    <p class="prep"><b>00 — Prepare</b><span>Before you arrive, your artist reads your brief and builds the set, characters and props, so you start directing from minute one.</span></p>
+    <div class="flow" style="margin-top:32px">
+      <figure><div class="pic sketch"><svg role="img" aria-label="Hand-drawn top view: a car, characters A and B, camera 1" xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 312 202"><path d="M0.8800765996820933 0.9895352543310753 C59.67308569150062 0.4451471097166636, 119.42766788483358 -2.5251854333508628, 299.1852865199266 0.4027761778872839 M-0.6659275917051377 0.2716400012901786 C66.85671463297165 -0.7601825572891511, 132.89982647478064 -1.3450150713688291, 299.40418102512706 0.7728495082576874 M302.15138594172896 -2.4492068018764255 C300.064650710918 43.047799587808555, 301.03280095706134 80.35376937165857, 301.9467668559402 188.78290309049189 M300.41674879360943 -1.1189836787059901 C301.34366683222356 49.79102883450687, 299.97661088563507 102.02862446997315, 300.56962758470326 190.49314121138303 M301.0808183462506 189.78087986416895 C236.35610674999785 193.45794015152862, 168.86811759769117 192.89995140756542, 1.8853276471363312 189.58573811785058 M299.0314673443486 189.8524430508455 C187.13601327310315 190.69385765835057, 75.26955385988344 190.41516917927683, 0.9639366724593217 190.04295788392463 M-1.008845767751336 189.60594487525523 C-0.5514715641811485 133.36649646181613, -2.9768782943561667 81.26445382535456, 0.828520467504859 -1.688513072952628 M0.3051396803930402 191.39751225244254 C-3.049847422361373 119.96889505535364, -2.341371218681335 50.508131976611914, 0.6170367972925305 1.3832421077415347" stroke="#1A1A1C" stroke-width="2.2" fill="none"/><path d="M39.60033765360713 69.89887726977467 C63.90567832253873 71.55586135424674, 85.23363175392151 69.05451989211143, 150.577934961766 68.29853940680623 M39.583736423030494 69.34087610505522 C66.52788332700729 71.1307370339632, 92.23673092983663 69.53565371382236, 149.77495199777186 70.70788444541395 M151.5027718834579 67.90158639624715 C150.34124066077172 82.39495340920985, 152.27754115305842 91.70624721050262, 151.09353371188044 120.36580618098378 M149.43349758721888 69.16203264258802 C148.9665438657999 85.83124632835388, 149.03243197262287 102.35562625862659, 149.73925516940653 119.58628242276609 M150.14784451052546 122.20236757472158 C124.63725455589592 124.06782158057392, 97.19004884809256 122.54595246951281, 42.34207847639918 121.67013426497579 M148.75840561725198 120.99755037091673 C112.45318626835942 117.91373349794746, 73.42704750113188 119.95363324055076, 41.22905921079219 118.71716414950788 M40.782308464497326 122.01188975051045 C40.35091267473995 99.83960187248886, 41.100099214389914 80.34212554842233, 38.85704093500972 69.42297385409475 M39.21027936078608 121.39502450488507 C39.03430421486497 103.19234514757991, 40.451256622225046 86.12537402696907, 39.834073594585064 71.36648421548307" stroke="#1A1A1C" stroke-width="1.8" fill="none"/><path d="M179.25047324957677 57.54519102121687 C181.7709903190676 56.62706559114067, 187.24508416987277 58.06864049796038, 189.8240731924458 58.86885207487073 C192.40306221501885 59.66906365178108, 193.69638303528788 60.19564923176571, 194.72440738501498 62.34646048267897 C195.7524317347421 64.49727173359224, 196.07352067455258 69.10777895610767, 195.99221929080846 71.77371958035033 C195.91091790706434 74.439660204593, 195.88743840883268 76.48644926050348, 194.23659908255033 78.34210422813499 C192.58575975626798 80.1977591957665, 188.69008873955082 82.58370416109919, 186.08718333311444 82.90764938613938 C183.48427792667806 83.23159461117957, 180.70937723744578 82.104759509843, 178.61916664393206 80.28577557837616 C176.52895605041834 78.46679164690931, 174.1218650481536 74.52337968802385, 173.5459197720321 71.99374579733828 C172.9699744959106 69.4641119066527, 173.70081696935134 67.60809292826099, 175.16349498720305 65.1079722342627 C176.62617300505477 62.60785154026442, 181.02366160062846 58.246572746465546, 182.32198787914237 56.99302163334856 C183.62031415765628 55.73947052023158, 182.81289340919548 57.34642114209653, 182.9534526582865 57.58666555556081 M187.70907965952625 57.945652269492854 C190.2438180804442 58.13168730130085, 193.38433043892178 58.4823190789341, 195.18878693532986 60.04928704557535 C196.99324343173794 61.6162550122166, 198.62368691466867 64.50723327854662, 198.5358186379747 67.34746006934034 C198.44795036128073 70.18768686013406, 196.61607589196487 74.97308916656542, 194.66157727516602 77.09064779033768 C192.70707865836718 79.20820641410995, 189.40614700550844 79.04071973787929, 186.80882693718166 80.05281181197394 C184.21150686885488 81.06490388606859, 180.84280674920336 84.05043947726175, 179.07765686520534 83.16320023490557 C177.31250698120732 82.2759609925494, 177.30274655215155 77.56866650569184, 176.21792763319357 74.72937635783688 C175.1331087142356 71.89008620998193, 172.40662233241517 68.7802892887145, 172.5687433514574 66.12745934777585 C172.73086437049966 63.47462940683721, 174.6844882737562 59.991438496935395, 177.19065374744696 58.81239671220501 C179.69681922113773 57.63335492747462, 186.3974680675583 59.13835881254043, 187.60573619360198 59.053208639393546 C188.81400431964568 58.96805846624666, 185.01459959513764 58.23659280901428, 184.44026250370908 58.3014956733237" stroke="#1A1A1C" stroke-width="1.8" fill="none"/><path d="M186.40047271504997 71.81842817768454 C185.78176795533895 65.87937958508729, 184.83951811841726 63.497249785214656, 183.8491089464724 55.57795516952872 M185.3972309922427 70.05722654707729 C185.7222249454886 66.25399592004716, 184.33822889989912 61.98517332829535, 185.6649327968806 56.011038223579526" stroke="#1A1A1C" stroke-width="1.8" fill="none"/><path d="M229.25967742035604 107.20605548001221 C231.85403797312804 107.80624426011033, 233.78820575902802 111.68766042178069, 235.09638076256675 114.26050595950204 C236.4045557661055 116.83335149722339, 237.3656726205066 119.95655568430209, 237.10872744158837 122.64312870634035 C236.85178226267016 125.32970172837861, 235.60540903397617 128.63462669723637, 233.55470968905755 130.37994409173163 C231.50401034413892 132.1252614862269, 227.41100794500642 133.01928607980642, 224.80453137207664 133.11503307331185 C222.19805479914686 133.21078006681728, 220.02404244719472 132.847740888067, 217.91585025147893 130.9544260527642 C215.80765805576314 129.06111121746142, 212.83411858240552 124.56438765899591, 212.15537819778189 121.75514406149512 C211.47663781315825 118.94590046399432, 212.58032122961956 116.5571692425591, 213.84340794373705 114.09896446775944 C215.10649465785454 111.64075969295979, 217.00651268321164 108.0252132147017, 219.7338984824868 107.00591541269718 C222.46128428176198 105.98661761069266, 227.9690499685911 107.71262037198949, 230.20772273938803 107.98317765573238 C232.44639551018497 108.25373493947527, 233.10840985224152 108.37432078604985, 233.1659351072685 108.62925911515447 M219.772341000067 105.98618511991684 C221.89612029722508 104.74879083422327, 225.53951557576778 106.71840660385094, 227.86154675727934 107.84457168076622 C230.1835779387909 108.97073675768151, 232.0764832999992 110.33413083753155, 233.70452808913637 112.74317558140856 C235.33257287827354 115.15222032528558, 237.74652049005977 119.55490265253889, 237.6298154921024 122.29884014402833 C237.51311049414505 125.04277763551778, 235.14978691490552 127.68932516001924, 233.00429810139215 129.20680053034522 C230.85880928787878 130.72427590067122, 227.0277959966475 131.0507532156806, 224.7568826110222 131.40369236598426 C222.4859692253969 131.7566315162879, 221.50306202593126 132.61429113798172, 219.37881778764034 131.3244354321672 C217.25457354934943 130.0345797263527, 213.0058638040691 126.66448174534301, 212.01141718127678 123.66455813109715 C211.01697055848447 120.6646345168513, 211.91402393273373 115.73030136802745, 213.41213805088645 113.32489374669204 C214.91025216903918 110.91948612535663, 219.42959685828185 110.15264099983007, 221.0001018901932 109.23211240308467 C222.57060692210456 108.31158380633927, 222.53335019863866 107.60816347021667, 222.83516824235457 107.80172216621966" stroke="#1A1A1C" stroke-width="1.8" fill="none"/><path d="M224.01675752162575 119.75121958627301 C222.48976654449638 119.1708984624685, 218.23362520641308 115.60921263565194, 213.42182572182406 110.406437160243 M223.97591545770965 120.67460537683411 C220.37958230177696 116.4941586078297, 215.9782458680814 113.88118980736533, 211.44634074873179 109.44535449660131" stroke="#1A1A1C" stroke-width="1.8" fill="none"/><path d="M92.20118178762496 166.24607044421137 C95.12362827197164 171.68243354582935, 90.36762605034262 174.92830487234292, 80.82277236618101 184.2448879238218 M94.24307748060673 167.79306636769326 C89.6346413065523 173.6674303091079, 87.58109227724671 179.9749770616129, 82.9123319922015 184.97759555894882 M81.25970159210264 185.65555238686503 C90.30965382121504 187.01913132359087, 99.22709300406277 186.88285242010653, 109.42736799158156 188.68032163344324 M83.11724155526608 186.56711424905808 C89.26240308638663 186.0258256750241, 97.58349826466292 186.32264125515374, 108.18739309292286 186.6519884796813 M106.11745578683913 183.90828651152552 C102.23375058248192 178.72003012591452, 99.91984948180169 173.41875619863572, 96.19727466739714 169.64546992741526 M106.15441966038198 187.39142629820853 C103.25922589077354 181.7819632291734, 100.7437721211344 177.75662687438876, 95.80170723777265 168.4100745232776" stroke="#1A1A1C" stroke-width="1.8" fill="none"/><path d="M96.20135061442852 170.3955090790987 C106.77895415860414 151.74648609513045, 122.68914947274327 138.3384948236644, 159.511739847064 96.59415762722492 M94.73494569212198 166.76350442022084 C120.83820671913624 139.74846019780637, 143.78691606474518 114.69862207731603, 160.49980799108744 93.6315377816558" stroke="#1A1A1C" stroke-width="1.8" fill="none"/><path d="M94.60151944123209 168.94494771398604 C123.32697720943466 160.65420189296825, 147.30377915777714 157.79703242538494, 231.20070732794701 139.34342733062803 M95.22681390363724 168.53394247274846 C147.90532003513053 156.33175434316323, 201.9993099139303 146.57320265653357, 231.08728398997337 141.08548000436275" stroke="#1A1A1C" stroke-width="1.8" fill="none"/><path d="M183.00168826803565 83.49438634887338 C187.6539308610022 92.2127307883203, 193.88965198943615 96.50728224205972, 202.28967480883003 114.69269703403116 M185.7186821151525 83.50438052527606 C188.76005908462108 88.99975714229048, 193.68759443449676 95.40287025935947, 203.8747599888593 112.73942222706974" stroke="#FA5804" stroke-width="2.4" fill="none"/><path d="M206.20111425690354 110.82629499025643 C203.16800010601307 111.66394461906594, 202.14594656743708 110.76416049703069, 193.58467604391467 107.03968559914327 M205.72633019600065 112.7648911466822 C203.2082195138015 111.70717399755034, 200.76874900059252 110.25608292675078, 193.874832262734 107.01052422654874" stroke="#FA5804" stroke-width="2.4" fill="none"/><path d="M205.24121555298566 113.31595817118883 C203.3608826095007 109.56771520179161, 204.00997305067426 108.25957427608367, 203.96104711756985 99.00139700323847 M204.34145112290977 112.14715397819877 C204.80869182285664 109.59398844513856, 204.24100746584068 105.8392190801538, 203.59030844719092 100.11503914222624" stroke="#FA5804" stroke-width="2.4" fill="none"/><text x="178" y="50" font-family="Caveat, 'Comic Sans MS', cursive" font-weight="700" font-size="15" fill="#1A1A1C">A</text><text x="240" y="140" font-family="Caveat, 'Comic Sans MS', cursive" font-weight="700" font-size="15" fill="#1A1A1C">B</text><text x="72" y="100" font-family="Caveat, 'Comic Sans MS', cursive" font-weight="700" font-size="15" fill="#1A1A1C">CAR</text><text x="112" y="184" font-family="Caveat, 'Comic Sans MS', cursive" font-weight="700" font-size="15" fill="#1A1A1C">CAM 1</text></svg></div><figcaption><b>01 — Brief</b>Sketch it. A phone photo is fine.</figcaption></figure>
+      <figure><div class="pic"><img src="/session.jpg" alt="Illustration of a live session: the artist's Blender screen shared on a video call, with the director's note as a subtitle"></div><figcaption><b>02 — Direct</b>Live on Zoom. Say it like on set.</figcaption></figure>
+      <figure><div class="pic"><img src="/block-a.jpg" alt="Grey 3D blocking of the parking-garage scene with colour-coded stand-ins"></div><figcaption><b>03 — Block</b>Your artist stages it in 3D.</figcaption></figure>
+      <figure><div class="pic"><img src="/ai-a.jpg" alt="AI-generated example of the same scene: a man leaning on a black sedan, a woman facing him"></div><figcaption><b>04 — Generate</b>An AI-generated example, made from that blocking.</figcaption></figure>
+    </div>
+    <p class="note-s">Panel 02 shows the layout of a session. Real session recordings coming soon.</p>
+  </div>
 </section>
 
-<section id="backlot" style="background: #FFFFFF; color: #0B0B0C">
-<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 10vh, 112px) clamp(20px, 5vw, 28px)">
-<p style="margin: 0 0 12px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 13px; letter-spacing: 0.14em; color: #B23F00">03 — YOUR VIRTUAL BACKLOT</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px 40px; align-items: flex-end">
-<div style="flex: 1 1 460px; min-width: 0"><h2 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(32px, 4.2vw, 56px); line-height: 1.04; letter-spacing: -0.02em; color: #0B0B0C">Build once. Shoot again and again.</h2></div>
-<p style="flex: 1 1 340px; margin: 0; font-size: clamp(17px, 1.6vw, 20px); color: #45474D">Your sets. Your characters. Your cameras. One set, one performance — any angle, ready for your next session. Every session builds on the last: we keep your sets, characters, cameras and past blocking for 6 months after your last session.</p>
-</div>
-<div class="cam-row" style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 18px"><div style="flex: 1 1 300px; min-width: 0">
-<div style="border-radius: 14px; overflow: hidden; aspect-ratio: 960 / 1086; box-shadow: 0 20px 40px -24px rgba(11,11,12,0.5)"><img src="garage-final3-a.jpg" alt="CAM A, establishing shot. Top: AI-generated frame of a man leaning on a black sedan in a parking garage, a woman facing him with arms crossed. Bottom: the grey blocking frame it was generated from" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<p style="margin: 10px 0 0; font-size: 15px"><strong>CAM A</strong> <span style="color: #5E6067">· Establishing · 35mm</span></p>
-</div><div style="flex: 1 1 300px; min-width: 0">
-<div style="border-radius: 14px; overflow: hidden; aspect-ratio: 960 / 1086; box-shadow: 0 20px 40px -24px rgba(11,11,12,0.5)"><img src="garage-final3-b.jpg" alt="CAM B, close-up. Top: AI-generated close-up of the man leaning back against the car, looking screen right. Bottom: the matching colour-coded blocking stand-in" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<p style="margin: 10px 0 0; font-size: 15px"><strong>CAM B</strong> <span style="color: #5E6067">· Close-up · 50mm</span></p>
-</div><div style="flex: 1 1 300px; min-width: 0">
-<div style="border-radius: 14px; overflow: hidden; aspect-ratio: 960 / 1086; box-shadow: 0 20px 40px -24px rgba(11,11,12,0.5)"><img src="garage-final3-c.jpg" alt="CAM C, over the woman's shoulder. Top: AI-generated frame of the man leaning on the car, seen past her back. Bottom: the matching blocking frame" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<p style="margin: 10px 0 0; font-size: 15px"><strong>CAM C</strong> <span style="color: #5E6067">· Over the shoulder · 40mm</span></p>
-</div></div>
-<p style="margin: 12px 0 0; font-size: 14px; color: #5E6067">Top: AI-generated shot. Bottom: the real blocking it was generated from — one set, three cameras.<span class="m-only"> Swipe for more →</span></p>
-<p style="margin: 18px 0 0; font-size: 15px"><a href="blocking/" style="font-weight: 600; color: #B23F00; text-decoration: none">See how we stage a set for AI →</a></p>
-
-</div>
+<section class="backlot rule">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="mono eyebrow">03 — Your virtual backlot</p>
+        <h2 class="disp">Our CGI looks simple.<br><span>That’s the point.</span></h2>
+      </div>
+      <p class="lead" style="margin:0">Simple shapes, clear colours — less for AI to misinterpret. One set, any angle, ready for your next session. We keep your sets, characters and cameras for 6 months after your last session.</p>
+    </div>
+    <div class="cams">
+      <figure><img src="/cam-b.jpg" alt="CAM B close-up. Top: AI-generated example. Bottom: the blocking it came from"><figcaption class="mono"><b>CAM B · Close-up · 50mm</b><span>AI-generated example / blocking</span></figcaption></figure>
+      <figure><img src="/cam-c.jpg" alt="CAM C over the shoulder. Top: AI-generated example. Bottom: the blocking it came from"><figcaption class="mono"><b>CAM C · OTS · 40mm</b><span>AI-generated example / blocking</span></figcaption></figure>
+    </div>
+    <p style="margin-top: 28px"><a class="tlink" href="/blocking/">How we stage a set for AI →</a></p>
+  </div>
 </section>
 
-<section id="crew" style="background: #F7F7F8; color: #0B0B0C">
-<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 10vh, 112px) clamp(20px, 5vw, 28px)">
-<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end">
-<div style="flex: 1 1 420px; min-width: 0">
-<p style="margin: 0 0 12px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 13px; letter-spacing: 0.14em; color: #B23F00">04 — MEET YOUR CREW</p>
-<p style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(88px, 11vw, 150px); line-height: 0.88; letter-spacing: -0.04em">60<span style="color: #FA5804">+</span></p>
-<p style="margin: 14px 0 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(22px, 2.4vw, 30px)">A network of skilled Blender artists.</p>
-</div>
-<div style="flex: 1 1 340px; min-width: 0">
-<p style="margin: 0; font-size: clamp(19px, 1.8vw, 22px); line-height: 1.45">Real people. Real filmmaking skills. Ready to bring your direction to life.</p>
-<p style="margin: 12px 0 0; font-size: 14px; color: #5E6067">Selected from an Asia-based network of 60+ animation professionals and trained for live direction. Availability varies.</p>
-</div>
-</div>
-</div>
+<section class="crew rule">
+  <div class="wrap">
+    <div class="poster crewpic"><img src="/crew-call.jpg" alt="Illustration: a video call grid of smiling artists, many in DIRECTABLE caps, waving hello"></div>
+    <div>
+      <p class="mono eyebrow">04 — Your crew</p>
+      <h2 class="disp">Meet your crew.<br><span>Yes, they’re human.</span></h2>
+      <p class="stat">60+</p>
+      <p>A network of 60+ animation professionals across Asia. The artists you work with are selected and trained for live direction.</p>
+      <a class="tlink" href="/about/">Who we are →</a>
+    </div>
+  </div>
 </section>
 
-<section id="genres" style="background: #FFFFFF; color: #0B0B0C">
-<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 10vh, 112px) clamp(20px, 5vw, 28px)">
-<p style="margin: 0 0 12px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 13px; letter-spacing: 0.14em; color: #B23F00">05 — TWO WAYS TO DIRECT</p>
-<h2 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(32px, 4.2vw, 56px); line-height: 1.04; letter-spacing: -0.02em; color: #0B0B0C">Direct your shots. Soon, your actors.</h2>
-<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 18px">
-<div style="flex: 1 1 420px; min-width: 0; background: #0B0B0C; color: #FFFFFF; border-radius: 18px; overflow: hidden; display: flex; flex-wrap: wrap; align-items: stretch">
-<div style="flex: 1 1 200px; min-height: 170px; aspect-ratio: 500 / 345"><img src="lp-blocking-car.jpg" alt="Concept: simple 3D stand-ins of a driver and passenger blocked inside a car in Blender" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div style="flex: 1 1 230px; min-width: 0; padding: 18px 20px 20px">
-<p style="margin: 0; display: flex; flex-direction: column; gap: 8px; align-items: flex-start"><span style="font-family: Montserrat, sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 0.1em; color: #FA5804">LIVE BLOCKING</span><span style="font-size: 12px; font-weight: 700; color: #FFFFFF; background: #12805C; border-radius: 999px; padding: 3px 10px">Available now</span></p>
-<p style="margin: 6px 0 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 20px">Direct your shots.</p>
-<p style="margin: 6px 0 0; font-size: 14px; color: #C8C9CC">Your artist stages camera, movement and timing in 3D while you direct.</p>
-</div></div>
-<div style="flex: 1 1 420px; min-width: 0; background: #0B0B0C; color: #FFFFFF; border-radius: 18px; overflow: hidden; display: flex; flex-wrap: wrap; align-items: stretch">
-<div style="flex: 1 1 200px; min-height: 170px; aspect-ratio: 500 / 345"><img src="lp-performance-stage.jpg" alt="Concept: two actors rehearsing a scene at a table on a grey stage, a camera recording" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div style="flex: 1 1 230px; min-width: 0; padding: 18px 20px 20px">
-<p style="margin: 0; display: flex; flex-direction: column; gap: 8px; align-items: flex-start"><span style="font-family: Montserrat, sans-serif; font-weight: 800; font-size: 15px; letter-spacing: 0.1em; color: #FA5804">LIVE PERFORMANCE</span><span style="font-size: 12px; font-weight: 700; color: #FFFFFF; background: #5E6067; border-radius: 999px; padding: 3px 10px">Coming soon</span></p>
-<p style="margin: 6px 0 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 20px">Direct your actors.</p>
-<p style="margin: 6px 0 0; font-size: 14px; color: #C8C9CC">Real actors perform your scene while you direct online. Their performance becomes the reference for your AI shot.</p>
-</div></div>
-</div>
-<p style="margin: 14px 0 0; font-size: 14px; color: #5E6067">Concept images, not actual generation results.</p>
-</div>
+<section class="pricing rule" id="pricing">
+  <div class="wrap">
+    <p class="mono eyebrow">05 — Pricing</p>
+    <h2 class="disp">We prepare.<br><span>You direct.</span></h2>
+    <div class="plans">
+      <div class="plan">
+        <p class="mono" style="margin:0">Free trial</p>
+        <p class="price">$0 <small>/ 30 min</small></p>
+        <ul><li>One shot AI keeps getting wrong</li><li>Basic set preparation included</li><li>In return: share your AI results with us</li></ul>
+        <a class="btn" href="/apply/">Apply for a free session</a>
+      </div>
+      <div class="plan">
+        <p class="mono" style="margin:0">Live blocking <span class="tag mono">Launch price</span></p>
+        <p class="price">$69 <small>/ session hour</small></p>
+        <ul><li>Brief and references reviewed</li><li>Basic set and character preparation</li><li>Iterate freely within your session</li><li>Blocking video and Blender file delivered</li></ul>
+        <a class="btn ghost" href="mailto:hello@directable.live?subject=Booking%20a%20Live%20Blocking%20session">Talk to us</a>
+      </div>
+    </div>
+    <p class="fine"><b>Need more than a live session?</b> Our artists can also work offline — custom sets, characters, props or complex animation. Quoted in advance. <b>Teams:</b> monthly hours and a dedicated artist. <a href="mailto:hello@directable.live">Talk to us →</a><br>Brief due 48 hours ahead. AI generation credits not included.</p>
+    <div class="soon">
+      <img src="/lp-performance-stage.jpg" alt="Concept: two actors rehearsing a scene at a table on a grey stage, a camera recording">
+      <div><span class="tag mono" style="margin-left:0">Coming soon</span><h3>Live Performance. Direct your actors.</h3><p>Real actors perform your scene while you direct online. Their performance becomes the reference for your AI shot. <span style="color:var(--grey);font-size:14px">Concept image.</span></p></div>
+    </div>
+  </div>
 </section>
 
-<section id="pricing" style="background: #F7F7F8; color: #0B0B0C">
-<div style="max-width: 1200px; margin: 0 auto; padding: clamp(64px, 10vh, 112px) clamp(20px, 5vw, 28px)">
-<p style="margin: 0 0 12px; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 13px; letter-spacing: 0.14em; color: #B23F00">06 — PRICING</p>
-<h2 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(32px, 4.2vw, 56px); line-height: 1.04; letter-spacing: -0.02em; color: #0B0B0C">We prepare<span style='color: #FA5804'>.</span> You direct<span style='color: #FA5804'>.</span></h2>
-<p style="margin: 14px 0 0; font-size: clamp(17px, 1.6vw, 20px); color: #45474D; max-width: 640px">You pay for the hours you direct. Preparation and delivery come with every session.</p>
-<div style="margin-top: 28px; display: flex; flex-wrap: wrap; gap: 16px; align-items: stretch">
-<div style="flex: 1 1 280px; min-width: 0; border: 2px solid #FA5804; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 13px; letter-spacing: 0.12em">FREE TRIAL</p>
-<p style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 44px; line-height: 1">$0 <span style="font-size: 16px; font-weight: 600; color: #5E6067">/ 30 min</span></p>
-<p style="margin: 0; font-size: 15px; color: #45474D">Bring one shot that AI keeps getting wrong. Work on it live with a DIRECTABLE artist.</p>
-<p style="margin: 0; font-size: 14px; color: #5E6067">Send your brief ahead and your artist prepares before you arrive. No payment. No filmmaking experience or Blender skills needed — just share your AI results with us afterwards.</p>
-<a href="apply/" style="margin-top: auto; text-decoration: none; text-align: center; background: #FA5804; color: #0B0B0C; font-weight: 700; font-size: 15px; padding: 13px; border-radius: 10px">Apply for your free trial</a>
-</div>
-<div style="flex: 1.6 1 380px; min-width: 0; background: #0B0B0C; color: #FFFFFF; border-radius: 18px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-<p style="margin: 0; display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center"><span style="font-family: Montserrat, sans-serif; font-weight: 800; font-size: 13px; letter-spacing: 0.12em; color: #FA5804">LIVE BLOCKING</span><span style="background: #FA5804; color: #0B0B0C; border-radius: 999px; padding: 3px 10px; font-size: 12px; font-weight: 700">Launch price</span></p>
-<p style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 44px; line-height: 1">$69 <span style="font-size: 16px; font-weight: 600; color: #9A9CA1">/ session hour</span></p>
-<ul style="list-style: none; margin: 6px 0 4px; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #E4E5E7"><li style="display: flex; gap: 10px; align-items: flex-start"><span style="color: #FA5804; font-weight: 800">✓</span><span>Your artist reviews your brief and references</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><span style="color: #FA5804; font-weight: 800">✓</span><span>Your set, characters and props prepared before you arrive</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><span style="color: #FA5804; font-weight: 800">✓</span><span>Live direction for every hour you book</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><span style="color: #FA5804; font-weight: 800">✓</span><span>Unlimited changes during your session</span></li><li style="display: flex; gap: 10px; align-items: flex-start"><span style="color: #FA5804; font-weight: 800">✓</span><span>Blocking video and Blender file delivered</span></li></ul>
-<a href="apply/" style="margin-top: auto; text-decoration: none; text-align: center; border: 1.5px solid #FFFFFF; color: #FFFFFF; font-weight: 700; font-size: 15px; padding: 12px; border-radius: 10px">Book a session</a>
-</div>
-</div>
-<p style="margin: 16px 0 0; font-size: 15px; color: #2B2D31"><strong>Need more than a live session?</strong> Our artists can also work offline — custom sets, characters, props or complex animation — before or between your sessions. Quoted in advance, so your live time goes to directing, not waiting.</p>
-<p style="margin: 8px 0 0; font-size: 15px; color: #2B2D31"><strong>Teams and full productions:</strong> monthly hours, a dedicated artist and your sets kept for reuse. <a href="mailto:hello@directable.live?subject=Teams%20and%20productions" style="font-weight: 600; color: inherit">Talk to us →</a></p>
-<p style="margin: 10px 0 0; font-size: 14px; color: #5E6067">Basic preparation and delivery are always included. Send your brief 48 hours ahead; without it, setup happens within your session time. Custom assets, rigging and offline work are quoted in advance. AI generation credits not included.</p>
-</div>
+<section class="cta" id="apply">
+  <div class="wrap">
+    <div>
+      <p class="disp">Your film.<br>Your call.<br><span class="hot">Your crew.</span></p>
+      <p>Bring us the shot AI keeps getting wrong. Thirty minutes, free.</p>
+      <a class="btn o" href="/apply/">Apply for a free session</a>
+    </div>
+    <div class="poster">
+      <img src="/cta-set.jpg" alt="Illustration: a director in a director’s chair on a film set, surrounded by his crew — camera, boom, lights, script supervisor — framing two figures on a rock">
+    </div>
+  </div>
 </section>
 
-<section id="more" style="background: #FFFFFF; color: #0B0B0C">
-<div style="max-width: 1200px; margin: 0 auto; padding: clamp(48px, 8vh, 80px) clamp(20px, 5vw, 28px) 16px">
-<div style="display: flex; flex-wrap: wrap; gap: 14px">
-<a href="blocking/" style="flex: 1 1 260px; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 22px; border: 1px solid #E2E2E4; border-radius: 14px; text-decoration: none; color: inherit; background: #FFFFFF">
-<span><span style="display: block; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 19px">AI-Optimized Blocking</span><span style="color: #5E6067; font-size: 15px">How we stage a scene so AI reads it right</span></span><span style="flex: none; font-size: 22px; color: #FA5804">→</span></a>
-<a href="dictionary/" style="flex: 1 1 260px; min-width: 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 22px; border: 1px solid #E2E2E4; border-radius: 14px; text-decoration: none; color: inherit; background: #FFFFFF">
-<span><span style="display: block; font-family: Montserrat, sans-serif; font-weight: 800; font-size: 19px">The Visual Dictionary</span><span style="color: #5E6067; font-size: 15px">The few terms every client and artist should share</span></span><span style="flex: none; font-size: 22px; color: #FA5804">→</span></a>
-</div>
-</div>
-</section>
+</main>
 
-<section style="background: #FFFFFF; color: #0B0B0C">
-<div style="max-width: 1200px; margin: 0 auto; padding: clamp(24px, 5vh, 48px) clamp(20px, 5vw, 28px) clamp(48px, 8vh, 80px)">
-<div style="background: #0B0B0C; color: #FFFFFF; border-radius: 20px; padding: clamp(24px, 4vw, 44px); display: flex; flex-wrap: wrap; gap: 18px 32px; align-items: center; justify-content: space-between">
-<p style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(22px, 2.6vw, 32px)">Bring us your toughest shot<span style="color: #FA5804">.</span></p>
-<a href="apply/" style="text-decoration: none; background: #FA5804; color: #0B0B0C; font-weight: 700; padding: 15px 26px; border-radius: 10px; min-height: 48px; box-sizing: border-box; display: inline-flex; align-items: center">Try it free — 30 minutes</a>
-</div>
-</div>
-</section>
-
-<footer style="border-top: 1px solid #ECECEC">
-<div style="max-width: 1200px; margin: 0 auto; padding: 36px clamp(20px, 5vw, 28px) 40px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 32px">
-<img src="logo-full.png" alt="DIRECTABLE. You direct. We block. AI renders." style="height: 44px; width: auto">
-<nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 15px">
-<a href="#how" style="color: #2B2D31; text-decoration: none">How it works</a><a href="#pricing" style="color: #2B2D31; text-decoration: none">Pricing</a><a href="blocking/" style="color: #2B2D31; text-decoration: none">AI Blocking</a><a href="faq/" style="color: #2B2D31; text-decoration: none">FAQ</a><a href="dictionary/" style="color: #2B2D31; text-decoration: none">Visual Dictionary</a><a href="about/" style="color: #2B2D31; text-decoration: none">About</a><a href="apply/" style="color: #B23F00; font-weight: 600; text-decoration: none">Free trial</a>
-</nav>
-</div>
-<div style="max-width: 1200px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 28px) 36px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-size: 14px; color: #5E6067">
-<span>Control what matters. Let AI do the rest. · Tokyo · Jakarta</span>
-<span>Images are concept visuals unless marked otherwise. The Backlot shots are AI-generated from our real blocking frames.</span>
-</div>
+<footer>
+  <div class="wrap">
+    <span style="display:inline-flex;flex-direction:column;align-items:flex-start;gap:8px"><img class="dmark" src="/directable-d-white.svg" alt="DIRECTABLE."><span class="mono" style="font-size:10px;color:#8E8C87">You direct. We block. AI renders.</span></span>
+    <nav><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="/blocking/">AI Blocking</a><a href="/dictionary/">Dictionary</a><a href="/faq/">FAQ</a><a href="/about/">About</a></nav>
+    <span style="width:100%">Tokyo · Jakarta · Images are illustrations or concept visuals unless marked otherwise. AI-generated examples are made from our real blocking frames.</span>
+  </div>
 </footer>
-</div>
+
 </body>
 </html>
