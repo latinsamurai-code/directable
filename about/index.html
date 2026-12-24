@@ -164,6 +164,9 @@
   .person p { color: #2B2B2D; margin: 0 0 14px; max-width: 34em; }
   .story { max-width: 760px; }
   .story p { font-size: clamp(18px, 1.5vw, 20px); line-height: 1.65; color: #2B2B2D; margin: 0 0 18px; }
+  .byline { display: flex; gap: 18px; align-items: center; margin-top: 18px; }
+  .byline img { width: 96px; height: 96px; flex-shrink: 0; border: 1.5px solid var(--ink); object-fit: cover; }
+  .byline .sig { margin-top: 0 !important; }
   .story .sig { font-family: Caveat, cursive; font-size: 34px; color: var(--ink); margin-top: 10px; }
   .values { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
   @media (max-width: 900px) { .faq-group, .person, .values { grid-template-columns: 1fr; gap: 20px; } .person .ph { max-width: 300px; margin-right: 14px; } }
@@ -195,8 +198,10 @@
 <p>My director friends around the world told me the same thing.</p>
 <p>There are tools that let you block a scene yourself. But learning 3D software isn’t a director’s job. Our job is the story, the performance, the feeling of a moment.</p>
 <p>On a real set, directors work with a cinematographer and an assistant director — people who turn direction into a shot. That’s the crew I wanted for AI filmmaking. So we built it.</p>
+<div class="byline"><img src="/eiji.jpg" alt="Illustrated portrait of Eiji Han Shimizu in a DIRECTABLE cap" width="96" height="96"><div>
 <p class="sig">— Eiji</p>
-<p class="mono" style="color:var(--grey);font-size:12px;line-height:1.7;margin-top:8px">Eiji Han Shimizu · Co-founder · Director of the 3D animated feature <span style="text-transform:none">TRUE NORTH</span>.<br>DIRECTABLE grew out of the Asian animation community he has worked with since.</p>
+<p class="mono" style="color:var(--grey);font-size:12px;line-height:1.7;margin-top:4px">Eiji Han Shimizu · Co-founder · Director of the 3D animated feature <span style="text-transform:none">TRUE NORTH</span>.<br>DIRECTABLE grew out of the Asian animation community he has worked with since.</p>
+</div></div>
 </div></div></section>
 
 <section><div class="wrap values">
