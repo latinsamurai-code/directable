@@ -168,6 +168,11 @@
   @media (min-width: 901px) { .mpanel { display: none !important; } }
   /* Inter Tight headings */ .disp, h1, h2, h3 { letter-spacing: -0.035em; }
   html { scroll-padding-top: 76px; }
+  .madefor { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .madefor .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 20px; padding-top: 16px; padding-bottom: 16px; }
+  .madefor .mono { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #6B6964; }
+  .madefor ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 0; font-size: 15px; font-weight: 500; }
+  .madefor li + li::before { content: "·"; margin: 0 10px; color: #8E8C87; }
 </style>
 </head>
 <body>
@@ -196,6 +201,7 @@
     <div class="poster"><img src="/hero-session.jpg" alt="Illustration: a filmmaker on a video call directs a 3D artist, who moves two simple blocking figures on a rock in Blender; a sketchbook storyboard lies on the desk"></div>
   </div>
 </section>
+<div class="madefor"><div class="wrap"><span class="mono">Made for</span><ul><li>Narrative films</li><li>Animation</li><li>Commercials</li><li>Music videos</li><li>Game cinematics &amp; trailers</li></ul></div></div>
 
 <section class="problem">
   <div class="wrap">
